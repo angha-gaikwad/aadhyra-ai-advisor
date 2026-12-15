@@ -29,13 +29,12 @@ aadhyra-ai-advisor/
 ├── ai_advisor.py
 ├── schema.sql
 ├── requirements.txt
-├── .env
 ├── .env.example
 ├── .gitignore
-└── README.md
+├── README.md
+├── .env                 # Local only; never upload
+└── venv/                # Local virtual environment; never upload
 ```
-
-The `venv/` folder is created locally and should not be submitted.
 
 ## Technologies Used
 
@@ -57,14 +56,14 @@ Install the following before running the project:
 
 ## Installation and Setup
 
-### 1. Clone or download the project
+### 1. Clone the GitHub repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/angha-gaikwad/aadhyra-ai-advisor.git
 cd aadhyra-ai-advisor
 ```
 
-If you have downloaded the project as a ZIP file, extract it and open the project folder in VS Code.
+You can also download the repository as a ZIP file, extract it, and open the project folder in VS Code.
 
 ### 2. Create a virtual environment
 
@@ -96,7 +95,7 @@ SUPABASE_KEY=your_supabase_anon_or_publishable_key
 AI_API_KEY=your_gemini_api_key
 ```
 
-Do not upload the `.env` file or expose API keys publicly.
+**Important:** Do not upload the `.env` file or expose API keys publicly.
 
 ### 5. Configure Supabase
 
@@ -122,6 +121,7 @@ The application fetches active courses, generates an AI recommendation, displays
 - Use `.env.example` as a template without real credentials.
 - Never expose the Supabase service-role key.
 - Do not upload API keys to GitHub.
+- The `.gitignore` file excludes `.env` and the `venv/` folder.
 
 ## Database Tables
 
@@ -176,11 +176,4 @@ Status: Saved to Supabase!
 - requirements.txt
 - .env.example
 - .gitignore
-- README.md
-
-Screenshots of a successful terminal run and the saved Supabase recommendation should accompany the submission.
-
----
-
-**Project:** Aadhyra AI Course Advisor  
-**Purpose:** AI-powered personalized student course recommendations
+- README
